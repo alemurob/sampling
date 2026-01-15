@@ -40,30 +40,30 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of the survey is to understand reasons for employee turnover and perceived changes which employees feel would improve employee satisfication (based on scenario #1). To address these objectives the survey would target both current and former employees.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: Tech company employees (entry- and lower-level positions)
+Sampling frame: List of employee emails (individual)
+Sampling units: Individuals
+Overall sampling strategy: Stratified sampling based on employment status (current vs. former employees)
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. Are you a current or former employee at the company?
+2. If you responded positively to Q1 please state your current or former department and role.
+3. Have you recently left or considered leaving the company?
+4. If you responded positively to Q3 please state your reason for leaving or considering to leave?
+5. If you are a current employee, rate your current level of satisfication. If you recently left, rate your level of satisifcation prior to leaving.
+6. Which area should the company focus on to improve employee satisfication?
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +71,20 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: targeted respondent survey with cross-sectional design; stratified two-phase design; involves rejective sampling
+2. Sample size: 80,000 individuals (60,000 regular sample, 20,000 oversample)
+3. Target population: Persons aged 15 years and over living in private households in Canada, excluding residents of the Yukon, Northwest Territories and Nunavut and full time residents of institutions.
+4. Sampling frame: household and person; stratified by province and population groups.
+5. Survey mode(s): electronic questionnaire (EQ) or computer assisted telephone interviewing (CATI)
+6. Timeline: 2018 (past 12 months preceding interview date)
+7. Response rate: 40.9% (42.2% for regular sample and 37.1% for oversample)
+8. Weights: Estimation weights (person level) and bootstrap weights (for design-based variance estimation);
+9. Data processing: Social Survey Processing Environment (SSPE); automatic/manual edits at various stages, data verification, consistency checks and other means for error detection.
+10. Cleaning, imputation, etc: donor imputation carried out in four blocks: i) personal income and family income; ii) variables related to donations; iii) formal volunteering variables; iv) informal volunteering variables.
+11. Sources of error: sampling error, non-sampling error, coverage error.
+12. Limitations, known biases, etc: non-response bias (biases minimized through use of well-tested questionnaire, proven methodology, specialized interviewers and strict quality control).
+13. Link to documentation and any additional sources used: https://www150.statcan.gc.ca/n1/en/catalogue/45250011 https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=4430 
+
 ```
 
 ## Rubric
